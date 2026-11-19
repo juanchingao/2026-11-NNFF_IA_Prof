@@ -1,0 +1,2115 @@
+{
+  "search-results": {
+    "opensearch:totalResults": "132",
+    "opensearch:startIndex": "100",
+    "opensearch:itemsPerPage": "25",
+    "opensearch:Query": {
+      "@role": "request",
+      "@searchTerms": "TITLE-ABS-KEY((\"artificial intelligence\" OR \"generative AI\" OR ChatGPT OR \"large language model*\") AND ((\"medical educator*\" OR \"medical faculty\" OR \"faculty development\" OR \"clinical teacher*\" OR preceptor* OR supervisor* OR \"medical education\") OR (\"family medicine\" OR \"general practice\" OR \"primary care\" OR \"general practitioner*\")) AND (Spain OR Spanish OR \"España\"))",
+      "@startPage": "100"
+    },
+    "link": [
+      {
+        "@_fa": "true",
+        "@ref": "self",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=100&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+OR+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29%29+AND+%28Spain+OR+Spanish+OR+%22Espa%C3%B1a%22%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "first",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=0&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+OR+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29%29+AND+%28Spain+OR+Spanish+OR+%22Espa%C3%B1a%22%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "prev",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=75&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+OR+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29%29+AND+%28Spain+OR+Spanish+OR+%22Espa%C3%B1a%22%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "next",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=125&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+OR+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29%29+AND+%28Spain+OR+Spanish+OR+%22Espa%C3%B1a%22%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "last",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=107&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+OR+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29%29+AND+%28Spain+OR+Spanish+OR+%22Espa%C3%B1a%22%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      }
+    ],
+    "entry": [
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85146315187"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85146315187?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85146315187&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85146315187&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S2045232223437236"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85146315187",
+        "dc:identifier": "SCOPUS_ID:85146315187",
+        "eid": "2-s2.0-85146315187",
+        "dc:title": "Symptoms timeline and outcomes in amyotrophic lateral sclerosis using artificial intelligence",
+        "dc:creator": "Segura T.",
+        "prism:publicationName": "Scientific Reports",
+        "prism:eIssn": "20452322",
+        "prism:volume": "13",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": null,
+        "prism:coverDate": "2023-12-01",
+        "prism:coverDisplayDate": "December 2023",
+        "prism:doi": "10.1038/s41598-023-27863-2",
+        "citedby-count": "36",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Complejo Hospitalario Universitario de Albacete",
+            "affiliation-city": "Albacete",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "36639403",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "702",
+        "source-id": "21100200805",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85173706955"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85173706955?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85173706955&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85173706955&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S1748717X2300067X"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85173706955",
+        "dc:identifier": "SCOPUS_ID:85173706955",
+        "eid": "2-s2.0-85173706955",
+        "dc:title": "Cancer care at the time of the fourth industrial revolution: an insight to healthcare professionals’ perspectives on cancer care and artificial intelligence",
+        "dc:creator": "Hesso I.",
+        "prism:publicationName": "Radiation Oncology",
+        "prism:eIssn": "1748717X",
+        "prism:volume": "18",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": null,
+        "prism:coverDate": "2023-12-01",
+        "prism:coverDisplayDate": "December 2023",
+        "prism:doi": "10.1186/s13014-023-02351-z",
+        "citedby-count": "33",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Kingston University",
+            "affiliation-city": "Kingston Upon Thames",
+            "affiliation-country": "United Kingdom"
+          }
+        ],
+        "pubmed-id": "37814325",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "167",
+        "source-id": "5800179603",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85176927107"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85176927107?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85176927107&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85176927107&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S2692436623000064"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85176927107",
+        "dc:identifier": "SCOPUS_ID:85176927107",
+        "eid": "2-s2.0-85176927107",
+        "dc:title": "Perspectives of Latinx Patients with Diabetes on Teleophthalmology, Artificial Intelligence-Based Image Interpretation, and Virtual Care: A Qualitative Study",
+        "dc:creator": "Pelayo C.",
+        "prism:publicationName": "Telemedicine Reports",
+        "prism:eIssn": "26924366",
+        "prism:volume": "4",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": "317-326",
+        "prism:coverDate": "2023-10-01",
+        "prism:coverDisplayDate": "1 October 2023",
+        "prism:doi": "10.1089/tmr.2023.0045",
+        "citedby-count": "16",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "University of Wisconsin School of Medicine and Public Health",
+            "affiliation-city": "Madison",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "21101098755",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85164507669"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85164507669?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85164507669&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85164507669&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85164507669",
+        "dc:identifier": "SCOPUS_ID:85164507669",
+        "eid": "2-s2.0-85164507669",
+        "dc:title": "Highlights of the 35th EANM Annual Congress 2022, onsite edition in Barcelona, Spain: “FROM BARCELONA WITH LOVE”",
+        "dc:creator": "Albert N.L.",
+        "prism:publicationName": "European Journal of Nuclear Medicine and Molecular Imaging",
+        "prism:issn": "16197070",
+        "prism:eIssn": "16197089",
+        "prism:volume": "50",
+        "prism:issueIdentifier": "11",
+        "prism:pageRange": "3168-3176",
+        "prism:coverDate": "2023-09-01",
+        "prism:coverDisplayDate": "September 2023",
+        "prism:doi": "10.1007/s00259-023-06306-0",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Klinikum der Universität München",
+            "affiliation-city": "Munich",
+            "affiliation-country": "Germany"
+          }
+        ],
+        "pubmed-id": "37432447",
+        "prism:aggregationType": "Journal",
+        "subtype": "ed",
+        "subtypeDescription": "Editorial",
+        "source-id": "16676",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85168519787"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85168519787?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85168519787&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85168519787&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85168519787",
+        "dc:identifier": "SCOPUS_ID:85168519787",
+        "eid": "2-s2.0-85168519787",
+        "dc:title": "ERS International Congress 2022: highlights from the Thoracic Oncology Assembly",
+        "dc:creator": "Catarata M.J.",
+        "prism:publicationName": "Erj Open Research",
+        "prism:eIssn": "23120541",
+        "prism:volume": "9",
+        "prism:issueIdentifier": "4",
+        "prism:pageRange": null,
+        "prism:coverDate": "2023-07-01",
+        "prism:coverDisplayDate": "1 July 2023",
+        "prism:doi": "10.1183/23120541.00579-2022",
+        "citedby-count": "2",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "i3S - Instituto de Investigação e Inovação em Saúde, Universidade do Porto, Portugal",
+            "affiliation-city": "Porto",
+            "affiliation-country": "Portugal"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Hospital de Braga",
+            "affiliation-city": "Braga",
+            "affiliation-country": "Portugal"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "00579-2022",
+        "source-id": "21100782250",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85152589099"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85152589099?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85152589099&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85152589099&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S2253654X23000252"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85152589099",
+        "dc:identifier": "SCOPUS_ID:85152589099",
+        "eid": "2-s2.0-85152589099",
+        "dc:title": "Exploring the opinion of Spanish medical specialists about the usefulness of radiomics in oncology",
+        "dc:creator": "Cárcamo Ibarra P.M.",
+        "prism:publicationName": "Revista Espanola De Medicina Nuclear E Imagen Molecular",
+        "prism:issn": "2253654X",
+        "prism:eIssn": "22538070",
+        "prism:volume": "42",
+        "prism:issueIdentifier": "4",
+        "prism:pageRange": "231-237",
+        "prism:coverDate": "2023-07-01",
+        "prism:coverDisplayDate": "1 July 2023",
+        "prism:doi": "10.1016/j.remn.2023.02.001",
+        "pii": "S2253654X23000252",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Hospital Clinico Universitario de Valencia",
+            "affiliation-city": "Valencia",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "21100203935",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85148710801"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85148710801?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85148710801&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85148710801&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0001407923000365"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85148710801",
+        "dc:identifier": "SCOPUS_ID:85148710801",
+        "eid": "2-s2.0-85148710801",
+        "dc:title": "Inaugural address by the President for the year 2023",
+        "dc:creator": "Goullé J.P.",
+        "prism:publicationName": "Bulletin De L Academie Nationale De Medecine",
+        "prism:issn": "00014079",
+        "prism:volume": "207",
+        "prism:issueIdentifier": "3",
+        "prism:pageRange": "341-345",
+        "prism:coverDate": "2023-03-01",
+        "prism:coverDisplayDate": "March 2023",
+        "prism:doi": "10.1016/j.banm.2023.01.014",
+        "pii": "S0001407923000365",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Academie Nationale de Médecine",
+            "affiliation-city": "Paris",
+            "affiliation-country": "France"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "26496",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfree2read"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Bronze"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85173669075"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85173669075?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85173669075&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85173669075&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S2352914823001600"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85173669075",
+        "dc:identifier": "SCOPUS_ID:85173669075",
+        "eid": "2-s2.0-85173669075",
+        "dc:title": "Application of ChatGPT in multilingual medical education: How does ChatGPT fare in 2023's Iranian residency entrance examination",
+        "dc:creator": "Khorshidi H.",
+        "prism:publicationName": "Informatics in Medicine Unlocked",
+        "prism:issn": "23529148",
+        "prism:volume": "41",
+        "prism:pageRange": null,
+        "prism:coverDate": "2023-01-01",
+        "prism:coverDisplayDate": "January 2023",
+        "prism:doi": "10.1016/j.imu.2023.101314",
+        "pii": "S2352914823001600",
+        "citedby-count": "28",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Università degli Studi di Padova",
+            "affiliation-city": "Padua",
+            "affiliation-country": "Italy"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "101314",
+        "source-id": "21100780477",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85136726709"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85136726709?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85136726709&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85136726709&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85136726709",
+        "dc:identifier": "SCOPUS_ID:85136726709",
+        "eid": "2-s2.0-85136726709",
+        "dc:title": "Systemic Corticosteroids in Patients With Bronchial Asthma: A Real-Life Study",
+        "dc:creator": "Izquierdo J.L.",
+        "prism:publicationName": "Journal of Investigational Allergology and Clinical Immunology",
+        "prism:issn": "10189068",
+        "prism:eIssn": "16980808",
+        "prism:volume": "33",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": "30-38",
+        "prism:coverDate": "2023-01-01",
+        "prism:coverDisplayDate": "2023",
+        "prism:doi": "10.18176/jiaci.0765",
+        "citedby-count": "16",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidad de Alcalá",
+            "affiliation-city": "Alcala de Henares",
+            "affiliation-country": "Spain"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Hospital Universitario de Guadalajara",
+            "affiliation-city": "Guadalajara",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "34779775",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "38787",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85144585276"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85144585276?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85144585276&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85144585276&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S1525505022003043"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85144585276",
+        "dc:identifier": "SCOPUS_ID:85144585276",
+        "eid": "2-s2.0-85144585276",
+        "dc:title": "My homage to professor Steve C. Schachter: Human expressions in the epilepsies, neuroscience, and the arts",
+        "dc:creator": "Garcia-Cairasco N.",
+        "prism:publicationName": "Epilepsy and Behavior",
+        "prism:issn": "15255050",
+        "prism:eIssn": "15255069",
+        "prism:volume": "137",
+        "prism:pageRange": null,
+        "prism:coverDate": "2022-12-01",
+        "prism:coverDisplayDate": "December 2022",
+        "prism:doi": "10.1016/j.yebeh.2022.108855",
+        "pii": "S1525505022003043",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidade de São Paulo",
+            "affiliation-city": "Sao Paulo",
+            "affiliation-country": "Brazil"
+          }
+        ],
+        "pubmed-id": "36463046",
+        "prism:aggregationType": "Journal",
+        "subtype": "le",
+        "subtypeDescription": "Letter",
+        "article-number": "108855",
+        "source-id": "13163",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85126037835"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85126037835?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85126037835&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85126037835&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S1869410122000175"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85126037835",
+        "dc:identifier": "SCOPUS_ID:85126037835",
+        "eid": "2-s2.0-85126037835",
+        "dc:title": "The current state of knowledge on imaging informatics: a survey among Spanish radiologists",
+        "dc:creator": "Eiroa D.",
+        "prism:publicationName": "Insights into Imaging",
+        "prism:eIssn": "18694101",
+        "prism:volume": "13",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": null,
+        "prism:coverDate": "2022-12-01",
+        "prism:coverDisplayDate": "December 2022",
+        "prism:doi": "10.1186/s13244-022-01164-0",
+        "citedby-count": "12",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Hospital Universitari Vall d'Hebron",
+            "affiliation-city": "Barcelona",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "34",
+        "source-id": "21100212112",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85144512814"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85144512814?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85144512814&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85144512814&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85144512814",
+        "dc:identifier": "SCOPUS_ID:85144512814",
+        "eid": "2-s2.0-85144512814",
+        "dc:title": "Graphic Model of Virtual Teaching Supervision through Fuzzy Logic in Non-University Educational Centers",
+        "dc:creator": "Falla-Falcón N.",
+        "prism:publicationName": "International Journal of Environmental Research and Public Health",
+        "prism:issn": "16617827",
+        "prism:eIssn": "16604601",
+        "prism:volume": "19",
+        "prism:issueIdentifier": "24",
+        "prism:pageRange": null,
+        "prism:coverDate": "2022-12-01",
+        "prism:coverDisplayDate": "December 2022",
+        "prism:doi": "10.3390/ijerph192416533",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidad Pablo de Olavide, de Sevilla",
+            "affiliation-city": "Sevilla",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "36554411",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "16533",
+        "source-id": "144989",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85142374827"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85142374827?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85142374827&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85142374827&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85142374827",
+        "dc:identifier": "SCOPUS_ID:85142374827",
+        "eid": "2-s2.0-85142374827",
+        "dc:title": "Developing an Artificial Intelligence Model for Reading Chest X-rays: Protocol for a Prospective Validation Study",
+        "dc:creator": "Catalina Q.M.",
+        "prism:publicationName": "Jmir Research Protocols",
+        "prism:eIssn": "19290748",
+        "prism:volume": "11",
+        "prism:issueIdentifier": "11",
+        "prism:pageRange": null,
+        "prism:coverDate": "2022-11-01",
+        "prism:coverDisplayDate": "November 2022",
+        "prism:doi": "10.2196/39536",
+        "citedby-count": "10",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Institut Catala de la Salut",
+            "affiliation-city": "Barcelona",
+            "affiliation-country": "Spain"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Fundació Institut Universitari per a la Recerca a l'Atenció Primària de Salut Jordi Gol i Gurina",
+            "affiliation-city": "Sant Fruitos de Bages",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "e39536",
+        "source-id": "21100967335",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85139225456"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85139225456?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85139225456&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85139225456&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S1664302X22031577"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85139225456",
+        "dc:identifier": "SCOPUS_ID:85139225456",
+        "eid": "2-s2.0-85139225456",
+        "dc:title": "Innovative gamification and outreach tools to raise awareness about antimicrobial resistance",
+        "dc:creator": "Tarín-Pelló A.",
+        "prism:publicationName": "Frontiers in Microbiology",
+        "prism:eIssn": "1664302X",
+        "prism:volume": "13",
+        "prism:pageRange": null,
+        "prism:coverDate": "2022-09-15",
+        "prism:coverDisplayDate": "15 September 2022",
+        "prism:doi": "10.3389/fmicb.2022.977319",
+        "citedby-count": "19",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidad Cardenal Herrera-CEU",
+            "affiliation-city": "Moncada",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "977319",
+        "source-id": "21100226442",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85132950291"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85132950291?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85132950291&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85132950291&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S2291522222001814"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85132950291",
+        "dc:identifier": "SCOPUS_ID:85132950291",
+        "eid": "2-s2.0-85132950291",
+        "dc:title": "Effectiveness of a Conversational Chatbot (Dejal@bot) for the Adult Population to Quit Smoking: Pragmatic, Multicenter, Controlled, Randomized Clinical Trial in Primary Care",
+        "dc:creator": "Olano-Espinosa E.",
+        "prism:publicationName": "Jmir Mhealth and Uhealth",
+        "prism:eIssn": "22915222",
+        "prism:volume": "10",
+        "prism:issueIdentifier": "6",
+        "prism:pageRange": null,
+        "prism:coverDate": "2022-06-01",
+        "prism:coverDisplayDate": "1 June 2022",
+        "prism:doi": "10.2196/34273",
+        "citedby-count": "48",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "IES Los Castillos",
+            "affiliation-city": "Alcorcon",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "35759328",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "e34273",
+        "source-id": "21100893578",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85103332578"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85103332578?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85103332578&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85103332578&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85103332578",
+        "dc:identifier": "SCOPUS_ID:85103332578",
+        "eid": "2-s2.0-85103332578",
+        "dc:title": "After the GDPR: Cybersecurity is the Elephant in the Artificial Intelligence Room",
+        "dc:creator": "Degli-Esposti S.",
+        "prism:publicationName": "European Business Law Review",
+        "prism:issn": "09596941",
+        "prism:eIssn": "1875841X",
+        "prism:volume": "32",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": "1-23",
+        "prism:coverDate": "2021-01-01",
+        "prism:coverDisplayDate": "2021",
+        "prism:doi": "10.54648/eulr2021001",
+        "citedby-count": "6",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Coventry University",
+            "affiliation-city": "Coventry",
+            "affiliation-country": "United Kingdom"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "CSIC - Instituto de Políticas y Bienes Públicos (IPP)",
+            "affiliation-city": "Madrid",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "21100832753",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfree2read"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Bronze"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85094932258"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85094932258?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85094932258&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85094932258&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85094932258",
+        "dc:identifier": "SCOPUS_ID:85094932258",
+        "eid": "2-s2.0-85094932258",
+        "dc:title": "Clinical Characteristics and Prognostic Factors for Intensive Care Unit Admission of Patients with COVID-19: Retrospective Study Using Machine Learning and Natural Language Processing",
+        "dc:creator": "Izquierdo J.L.",
+        "prism:publicationName": "Journal of Medical Internet Research",
+        "prism:eIssn": "14388871",
+        "prism:volume": "22",
+        "prism:issueIdentifier": "10",
+        "prism:pageRange": null,
+        "prism:coverDate": "2020-10-01",
+        "prism:coverDisplayDate": "October 2020",
+        "prism:doi": "10.2196/21801",
+        "citedby-count": "105",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Hospital Universitario de Guadalajara",
+            "affiliation-city": "Guadalajara",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "33090964",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "e21801",
+        "source-id": "23709",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85079335996"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85079335996?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85079335996&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85079335996&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85079335996",
+        "dc:identifier": "SCOPUS_ID:85079335996",
+        "eid": "2-s2.0-85079335996",
+        "dc:title": "Teleconsultations between patients and healthcare professionals in primary care in catalonia: The evaluation of text classification algorithms using supervised machine learning",
+        "dc:creator": "Seguí F.L.",
+        "prism:publicationName": "International Journal of Environmental Research and Public Health",
+        "prism:issn": "16617827",
+        "prism:eIssn": "16604601",
+        "prism:volume": "17",
+        "prism:issueIdentifier": "3",
+        "prism:pageRange": null,
+        "prism:coverDate": "2020-02-01",
+        "prism:coverDisplayDate": "1 February 2020",
+        "prism:doi": "10.3390/ijerph17031093",
+        "citedby-count": "23",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universitat Pompeu Fabra Barcelona",
+            "affiliation-city": "Barcelona",
+            "affiliation-country": "Spain"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Ministry of Health",
+            "affiliation-city": "Barcelona",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "32050435",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "1093",
+        "source-id": "144989",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85082139738"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85082139738?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85082139738&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85082139738&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85082139738",
+        "dc:identifier": "SCOPUS_ID:85082139738",
+        "eid": "2-s2.0-85082139738",
+        "dc:title": "Validation of Automated Screening for Referable Diabetic Retinopathy With an Autonomous Diagnostic Artificial Intelligence System in a Spanish Population",
+        "dc:creator": "Shah A.",
+        "prism:publicationName": "Journal of Diabetes Science and Technology",
+        "prism:eIssn": "19322968",
+        "prism:volume": "15",
+        "prism:issueIdentifier": "3",
+        "prism:pageRange": "655-663",
+        "prism:coverDate": "2020-01-01",
+        "prism:coverDisplayDate": "2020",
+        "prism:doi": "10.1177/1932296820906212",
+        "citedby-count": "58",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "IDx Technologies Inc.",
+            "affiliation-city": "Coralville",
+            "affiliation-country": "United States"
+          }
+        ],
+        "pubmed-id": "32174153",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "19700174684",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfree2read"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Bronze"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85076001635"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85076001635?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85076001635&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85076001635&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S147269471000498X"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85076001635",
+        "dc:identifier": "SCOPUS_ID:85076001635",
+        "eid": "2-s2.0-85076001635",
+        "dc:title": "Effectiveness of a chat-bot for the adult population to quit smoking: Protocol of a pragmatic clinical trial in primary care (Dejal@)",
+        "dc:creator": "Avila-Tomas J.F.",
+        "prism:publicationName": "BMC Medical Informatics and Decision Making",
+        "prism:eIssn": "14726947",
+        "prism:volume": "19",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": null,
+        "prism:coverDate": "2019-12-03",
+        "prism:coverDisplayDate": "3 December 2019",
+        "prism:doi": "10.1186/s12911-019-0972-z",
+        "citedby-count": "22",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidad Rey Juan Carlos",
+            "affiliation-city": "Madrid",
+            "affiliation-country": "Spain"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Madrid Regional Health Service",
+            "affiliation-city": "Leganes",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "31796061",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "249",
+        "source-id": "23602",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85071449503"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85071449503?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85071449503&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85071449503&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85071449503",
+        "dc:identifier": "SCOPUS_ID:85071449503",
+        "eid": "2-s2.0-85071449503",
+        "dc:title": "Improving adherence to clinical pathways through natural language processing on electronic medical records",
+        "dc:creator": "Cruz N.P.",
+        "prism:publicationName": "Studies in Health Technology and Informatics",
+        "prism:issn": "09269630",
+        "prism:eIssn": "18798365",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9781643680026]"
+          }
+        ],
+        "prism:volume": "264",
+        "prism:pageRange": "561-565",
+        "prism:coverDate": "2019-08-21",
+        "prism:coverDisplayDate": "21 August 2019",
+        "prism:doi": "10.3233/SHTI190285",
+        "citedby-count": "15",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "MedSavana S.L.",
+            "affiliation-city": "Madrid",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "31437986",
+        "prism:aggregationType": "Book Series",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "19582",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85041423479"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85041423479?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85041423479&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85041423479&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S1386505617304677"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85041423479",
+        "dc:identifier": "SCOPUS_ID:85041423479",
+        "eid": "2-s2.0-85041423479",
+        "dc:title": "Perceptions of the use of intelligent information access systems in university level active learning activities among teachers of biomedical subjects",
+        "dc:creator": "Aparicio F.",
+        "prism:publicationName": "International Journal of Medical Informatics",
+        "prism:issn": "13865056",
+        "prism:eIssn": "18728243",
+        "prism:volume": "112",
+        "prism:pageRange": "21-33",
+        "prism:coverDate": "2018-04-01",
+        "prism:coverDisplayDate": "April 2018",
+        "prism:doi": "10.1016/j.ijmedinf.2017.12.016",
+        "pii": "S1386505617304677",
+        "citedby-count": "30",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidad Europea de Madrid",
+            "affiliation-city": "Villaviciosa de Odon",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "29500018",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "23689",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105008163759"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105008163759?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105008163759&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105008163759&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105008163759",
+        "dc:identifier": "SCOPUS_ID:105008163759",
+        "eid": "2-s2.0-105008163759",
+        "dc:title": "Use of Interpreter Phone",
+        "dc:creator": "Moore D.",
+        "prism:publicationName": "Diversity and Inclusion in Quality Patient Care Your Story Our Story A Case Based Compendium",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783319927619, 9783319927626]"
+          }
+        ],
+        "prism:pageRange": "193-197",
+        "prism:coverDate": "2018-01-01",
+        "prism:coverDisplayDate": "1 January 2018",
+        "prism:doi": "10.1007/978-3-319-92762-6_27",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Central Virginia Health Services",
+            "affiliation-city": "Charlottesville",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Book",
+        "subtype": "ch",
+        "subtypeDescription": "Book Chapter",
+        "source-id": "21101301516",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85006427700"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85006427700?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85006427700&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85006427700&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85006427700",
+        "dc:identifier": "SCOPUS_ID:85006427700",
+        "eid": "2-s2.0-85006427700",
+        "dc:title": "Evaluating the QoE of a mobile DSS for diagnosis of red eye diseases by medical students",
+        "dc:creator": "López M.M.",
+        "prism:publicationName": "2016 IEEE 18th International Conference on E Health Networking Applications and Services Healthcom 2016",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9781509033706]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2016-11-18",
+        "prism:coverDisplayDate": "18 November 2016",
+        "prism:doi": "10.1109/HealthCom.2016.7749498",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidad de Valladolid",
+            "affiliation-city": "Valladolid",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "article-number": "7749498",
+        "source-id": "21100788904",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/84905906948"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/84905906948?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84905906948&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84905906948&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/84905906948",
+        "dc:identifier": "SCOPUS_ID:84905906948",
+        "eid": "2-s2.0-84905906948",
+        "dc:title": "Multicentre evaluation of the INTERPRET decision support system 2.0 for brain tumour classification",
+        "dc:creator": "Julià-Sapé M.",
+        "prism:publicationName": "NMR in Biomedicine",
+        "prism:issn": "09523480",
+        "prism:eIssn": "10991492",
+        "prism:volume": "27",
+        "prism:issueIdentifier": "9",
+        "prism:pageRange": "1009-1018",
+        "prism:coverDate": "2014-01-01",
+        "prism:coverDisplayDate": "September 2014",
+        "prism:doi": "10.1002/nbm.3144",
+        "citedby-count": "11",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universitat Autònoma de Barcelona",
+            "affiliation-city": "Cerdanyola del Valles",
+            "affiliation-country": "Spain"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Centro de Investigación Biomédica en Red de Bioingeniería, Biomateriales y Nanomedicina",
+            "affiliation-city": "Madrid",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "25042391",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "17304",
+        "openaccess": "0",
+        "openaccessFlag": false
+      }
+    ]
+  }
+}

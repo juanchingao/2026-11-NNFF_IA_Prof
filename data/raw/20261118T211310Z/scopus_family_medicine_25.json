@@ -1,0 +1,1957 @@
+{
+  "search-results": {
+    "opensearch:totalResults": "780",
+    "opensearch:startIndex": "25",
+    "opensearch:itemsPerPage": "25",
+    "opensearch:Query": {
+      "@role": "request",
+      "@searchTerms": "TITLE-ABS-KEY((\"artificial intelligence\" OR \"generative AI\" OR ChatGPT OR \"large language model*\") AND (\"family medicine\" OR \"general practice\" OR \"primary care\" OR \"general practitioner*\") AND (\"training need*\" OR \"learning need*\" OR competenc* OR literacy OR survey* OR questionnaire* OR readiness OR attitude*))",
+      "@startPage": "25"
+    },
+    "link": [
+      {
+        "@_fa": "true",
+        "@ref": "self",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=25&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29+AND+%28%22training+need*%22+OR+%22learning+need*%22+OR+competenc*+OR+literacy+OR+survey*+OR+questionnaire*+OR+readiness+OR+attitude*%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "first",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=0&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29+AND+%28%22training+need*%22+OR+%22learning+need*%22+OR+competenc*+OR+literacy+OR+survey*+OR+questionnaire*+OR+readiness+OR+attitude*%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "prev",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=0&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29+AND+%28%22training+need*%22+OR+%22learning+need*%22+OR+competenc*+OR+literacy+OR+survey*+OR+questionnaire*+OR+readiness+OR+attitude*%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "next",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=50&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29+AND+%28%22training+need*%22+OR+%22learning+need*%22+OR+competenc*+OR+literacy+OR+survey*+OR+questionnaire*+OR+readiness+OR+attitude*%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "last",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=755&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29+AND+%28%22training+need*%22+OR+%22learning+need*%22+OR+competenc*+OR+literacy+OR+survey*+OR+questionnaire*+OR+readiness+OR+attitude*%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      }
+    ],
+    "entry": [
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046820607"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046820607?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105046820607&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105046820607&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0738399126003472"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105046820607",
+        "dc:identifier": "SCOPUS_ID:105046820607",
+        "eid": "2-s2.0-105046820607",
+        "dc:title": "Quality of nutrition information for breast cancer: A mixed-methods analysis of online information",
+        "dc:creator": "Amin N.",
+        "prism:publicationName": "Patient Education and Counseling",
+        "prism:issn": "07383991",
+        "prism:eIssn": "18735134",
+        "prism:volume": "152",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-11-01",
+        "prism:coverDisplayDate": "November 2026",
+        "prism:doi": "10.1016/j.pec.2026.109814",
+        "pii": "S0738399126003472",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Adelaide University",
+            "affiliation-city": "Adelaide",
+            "affiliation-country": "Australia"
+          }
+        ],
+        "pubmed-id": "42580244",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "109814",
+        "source-id": "22460",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046910142"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046910142?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105046910142&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105046910142&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105046910142",
+        "dc:identifier": "SCOPUS_ID:105046910142",
+        "eid": "2-s2.0-105046910142",
+        "dc:title": "AI Patient Support and 6-Month Medication Adherence in a Digital Obesity Program: A Retrospective Analysis",
+        "dc:creator": "Talay L.",
+        "prism:publicationName": "Diabetes Obesity and Metabolism",
+        "prism:issn": "14628902",
+        "prism:eIssn": "14631326",
+        "prism:volume": "28",
+        "prism:issueIdentifier": "11",
+        "prism:pageRange": "9980-9990",
+        "prism:coverDate": "2026-11-01",
+        "prism:coverDisplayDate": "November 2026",
+        "prism:doi": "10.1111/dom.71181",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Eucalyptus",
+            "affiliation-city": "Sydney",
+            "affiliation-country": "Australia"
+          }
+        ],
+        "pubmed-id": "42575845",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "25527",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105045977248"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105045977248?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105045977248&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105045977248&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0212656726000880"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105045977248",
+        "dc:identifier": "SCOPUS_ID:105045977248",
+        "eid": "2-s2.0-105045977248",
+        "dc:title": "Development and validation of Cefalytics: an artificial intelligence-based application for the rapid diagnosis of primary headaches",
+        "dc:creator": "Martínez Simón J.",
+        "prism:publicationName": "Atencion Primaria",
+        "prism:issn": "02126567",
+        "prism:eIssn": "15781275",
+        "prism:volume": "58",
+        "prism:issueIdentifier": "11",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-11-01",
+        "prism:coverDisplayDate": "November 2026",
+        "prism:doi": "10.1016/j.aprim.2026.103530",
+        "pii": "S0212656726000880",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Complejo Hospitalario Torrecardenas de Almeria",
+            "affiliation-city": "Almeria",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "42531864",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "103530",
+        "source-id": "28018",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105054138765"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105054138765?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105054138765&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105054138765&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0140673626015357"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105054138765",
+        "dc:identifier": "SCOPUS_ID:105054138765",
+        "eid": "2-s2.0-105054138765",
+        "dc:title": "Conversational diagnostic artificial intelligence in ambulatory primary care: a prospective feasibility study",
+        "dc:creator": "Brodeur P.G.",
+        "prism:publicationName": "Lancet",
+        "prism:issn": "01406736",
+        "prism:eIssn": "1474547X",
+        "prism:volume": "408",
+        "prism:issueIdentifier": "10565",
+        "prism:pageRange": "1732-1744",
+        "prism:coverDate": "2026-10-24",
+        "prism:coverDisplayDate": "24 October 2026",
+        "prism:doi": "10.1016/S0140-6736(26)01535-7",
+        "pii": "S0140673626015357",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Beth Israel Deaconess Medical Center",
+            "affiliation-city": "Boston",
+            "affiliation-country": "United States"
+          }
+        ],
+        "pubmed-id": "42849491",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "16590",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055722152"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055722152?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105055722152&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105055722152&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105055722152",
+        "dc:identifier": "SCOPUS_ID:105055722152",
+        "eid": "2-s2.0-105055722152",
+        "dc:title": "Foundation first: a health-system readiness framework for responsible AI adoption in Somalia",
+        "dc:creator": "Dahir H.G.",
+        "prism:publicationName": "Frontiers in Digital Health",
+        "prism:eIssn": "2673253X",
+        "prism:volume": "8",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-10-07",
+        "prism:coverDisplayDate": "7 October 2026",
+        "prism:doi": "10.3389/fdgth.2026.1959721",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Amoud University",
+            "affiliation-city": "Borama",
+            "affiliation-country": "Somalia"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "1959721",
+        "source-id": "21101090720",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105027915776"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105027915776?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105027915776&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105027915776&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105027915776",
+        "dc:identifier": "SCOPUS_ID:105027915776",
+        "eid": "2-s2.0-105027915776",
+        "dc:title": "Digital health applications, telemedicine and large language models in dermatology: results of a Germany-wide survey",
+        "dc:creator": "Henk L.",
+        "prism:publicationName": "JDDG Journal of the German Society of Dermatology",
+        "prism:issn": "16100379",
+        "prism:eIssn": "16100387",
+        "prism:volume": "24",
+        "prism:issueIdentifier": "10",
+        "prism:pageRange": "e1435-e1439",
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1111/ddg.70019x",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Fachbereich Medizin der Universität Marburg",
+            "affiliation-city": "Marburg",
+            "affiliation-country": "Germany"
+          }
+        ],
+        "pubmed-id": "41555607",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "24841",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105049551798"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105049551798?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105049551798&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105049551798&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105049551798",
+        "dc:identifier": "SCOPUS_ID:105049551798",
+        "eid": "2-s2.0-105049551798",
+        "dc:title": "Exploiting survey and online patient experience comments in general practice: validating a fine-tuned language model for automatic sentiment analysis",
+        "dc:creator": "Norman R.M.",
+        "prism:publicationName": "Family Practice",
+        "prism:issn": "02632136",
+        "prism:eIssn": "14602229",
+        "prism:volume": "43",
+        "prism:issueIdentifier": "5",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1093/fampra/cmag071",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Folkehelseinstituttet",
+            "affiliation-city": "Oslo",
+            "affiliation-country": "Norway"
+          }
+        ],
+        "pubmed-id": "42713859",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "cmag071",
+        "source-id": "27901",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041929816"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041929816?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041929816&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041929816&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S138650562600287X"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041929816",
+        "dc:identifier": "SCOPUS_ID:105041929816",
+        "eid": "2-s2.0-105041929816",
+        "dc:title": "Embedding LLMs in the patient portal to summarize acute minor illness information: a three-arm experimental study",
+        "dc:creator": "Esmaeilzadeh P.",
+        "prism:publicationName": "International Journal of Medical Informatics",
+        "prism:issn": "13865056",
+        "prism:eIssn": "18728243",
+        "prism:volume": "219",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1016/j.ijmedinf.2026.106547",
+        "pii": "S138650562600287X",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Florida International University",
+            "affiliation-city": "Miami",
+            "affiliation-country": "United States"
+          }
+        ],
+        "pubmed-id": "42296704",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "106547",
+        "source-id": "23689",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105047751889"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105047751889?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105047751889&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105047751889&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0749208126001841"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105047751889",
+        "dc:identifier": "SCOPUS_ID:105047751889",
+        "eid": "2-s2.0-105047751889",
+        "dc:title": "The Invisible Workforce: An Algorithmic Audit of Nursing, Primary Care, and Holistic Gaps in AI-Generated Survivorship Plans",
+        "dc:creator": "İnan M.",
+        "prism:publicationName": "Seminars in Oncology Nursing",
+        "prism:issn": "07492081",
+        "prism:eIssn": "18783449",
+        "prism:volume": "42",
+        "prism:issueIdentifier": "5",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1016/j.soncn.2026.152304",
+        "pii": "S0749208126001841",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "University of Health Sciences",
+            "affiliation-city": "Istanbul",
+            "affiliation-country": "Turkey"
+          }
+        ],
+        "pubmed-id": "42608279",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "152304",
+        "source-id": "29925",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105051250865"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105051250865?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105051250865&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105051250865&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105051250865",
+        "dc:identifier": "SCOPUS_ID:105051250865",
+        "eid": "2-s2.0-105051250865",
+        "dc:title": "Beyond one-size-fits-all: mapping information-seeking and decision-making pathways in cancer care",
+        "dc:creator": "Shanwetter Levit N.",
+        "prism:publicationName": "Supportive Care in Cancer",
+        "prism:issn": "09414355",
+        "prism:eIssn": "14337339",
+        "prism:volume": "34",
+        "prism:issueIdentifier": "10",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1007/s00520-026-11250-4",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Tel Aviv University",
+            "affiliation-city": "Tel Aviv-Yafo",
+            "affiliation-country": "Israel"
+          }
+        ],
+        "pubmed-id": "42773358",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "1003",
+        "source-id": "13147",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046100343"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046100343?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105046100343&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105046100343&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105046100343",
+        "dc:identifier": "SCOPUS_ID:105046100343",
+        "eid": "2-s2.0-105046100343",
+        "dc:title": "Shared Care for Stable Vulvar Lichen Sclerosus: Results From the International SHAREd-LS Survey",
+        "dc:creator": "Wallett A.",
+        "prism:publicationName": "Journal of Lower Genital Tract Disease",
+        "prism:issn": "10892591",
+        "prism:eIssn": "15260976",
+        "prism:volume": "30",
+        "prism:issueIdentifier": "4",
+        "prism:pageRange": "363-367",
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1097/LGT.0000000000000972",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Adelaide University",
+            "affiliation-city": "Adelaide",
+            "affiliation-country": "Australia"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "The Queen Elizabeth Hospital, North Western Adelaide Health Service",
+            "affiliation-city": "Woodville South",
+            "affiliation-country": "Australia"
+          }
+        ],
+        "pubmed-id": "42476168",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "27585",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105036559437"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105036559437?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105036559437&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105036559437&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105036559437",
+        "dc:identifier": "SCOPUS_ID:105036559437",
+        "eid": "2-s2.0-105036559437",
+        "dc:title": "A Rheumatoid Arthritis Training Program for Primary Care Providers on the Navajo Nation",
+        "dc:creator": "Mandal J.",
+        "prism:publicationName": "Arthritis Care and Research",
+        "prism:issn": "2151464X",
+        "prism:eIssn": "21514658",
+        "prism:volume": "78",
+        "prism:issueIdentifier": "10",
+        "prism:pageRange": "1380-1386",
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1002/acr.80044",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "University of California, San Francisco",
+            "affiliation-city": "San Francisco",
+            "affiliation-country": "United States"
+          }
+        ],
+        "pubmed-id": "41869990",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "19143",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105044255953"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105044255953?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105044255953&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105044255953&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S1138359326001188"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105044255953",
+        "dc:identifier": "SCOPUS_ID:105044255953",
+        "eid": "2-s2.0-105044255953",
+        "dc:title": "From training to competency: The family physician facing artificial intelligence",
+        "dc:creator": "Therán-León J.S.",
+        "prism:publicationName": "Semergen",
+        "prism:issn": "11383593",
+        "prism:eIssn": "15788865",
+        "prism:volume": "52",
+        "prism:issueIdentifier": "7",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1016/j.semerg.2026.102801",
+        "pii": "S1138359326001188",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidad de Santander",
+            "affiliation-city": "Bucaramanga",
+            "affiliation-country": "Colombia"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Centro de Investigación Clínica SERVIMED",
+            "affiliation-city": "Bucaramanga",
+            "affiliation-country": "Colombia"
+          }
+        ],
+        "pubmed-id": "42425012",
+        "prism:aggregationType": "Journal",
+        "subtype": "le",
+        "subtypeDescription": "Letter",
+        "article-number": "102801",
+        "source-id": "7200153150",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105044959228"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105044959228?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105044959228&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105044959228&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0212656726001435"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105044959228",
+        "dc:identifier": "SCOPUS_ID:105044959228",
+        "eid": "2-s2.0-105044959228",
+        "dc:title": "Artificial intelligence beyond perceptions: Trust as the missing link in primary care",
+        "dc:creator": "Alngag M.D.",
+        "prism:publicationName": "Atencion Primaria",
+        "prism:issn": "02126567",
+        "prism:eIssn": "15781275",
+        "prism:volume": "58",
+        "prism:issueIdentifier": "10",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1016/j.aprim.2026.103585",
+        "pii": "S0212656726001435",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Kalinga State University",
+            "affiliation-city": "Tabuk",
+            "affiliation-country": "Philippines"
+          }
+        ],
+        "pubmed-id": "42468284",
+        "prism:aggregationType": "Journal",
+        "subtype": "le",
+        "subtypeDescription": "Letter",
+        "article-number": "103585",
+        "source-id": "28018",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105053516443"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105053516443?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105053516443&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105053516443&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105053516443",
+        "dc:identifier": "SCOPUS_ID:105053516443",
+        "eid": "2-s2.0-105053516443",
+        "dc:title": "The Finnish Diabetes Risk Score (FINDRISC) Combined with Explainable Machine Learning for Detection of Previously Unrecognized Dysglycemia in Primary Care: A CatBoost-Based Approach",
+        "dc:creator": "Türkoğlu Genç F.",
+        "prism:publicationName": "Healthcare Switzerland",
+        "prism:eIssn": "22279032",
+        "prism:volume": "14",
+        "prism:issueIdentifier": "19",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.3390/healthcare14193214",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Istanbul Kanuni Sultan Suleyman Training and Research Hospital",
+            "affiliation-city": "Istanbul",
+            "affiliation-country": "Turkey"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "3214",
+        "source-id": "21101041844",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105048071540"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105048071540?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105048071540&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105048071540&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105048071540",
+        "dc:identifier": "SCOPUS_ID:105048071540",
+        "eid": "2-s2.0-105048071540",
+        "dc:title": "Validation of an artificial intelligence-based drawing platform against the Clock Drawing Test for cognitive screening: a comparative study between Alzheimer's disease and healthy controls",
+        "dc:creator": "Sur Ünal Ü.",
+        "prism:publicationName": "Family Practice",
+        "prism:issn": "02632136",
+        "prism:eIssn": "14602229",
+        "prism:volume": "43",
+        "prism:issueIdentifier": "5",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1093/fampra/cmag066",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Marmara Üniversitesi Tip Fakültesi",
+            "affiliation-city": "Istanbul",
+            "affiliation-country": "Turkey"
+          }
+        ],
+        "pubmed-id": "42639755",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "cmag066",
+        "source-id": "27901",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105054228787"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105054228787?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105054228787&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105054228787&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105054228787",
+        "dc:identifier": "SCOPUS_ID:105054228787",
+        "eid": "2-s2.0-105054228787",
+        "dc:title": "Resident resource use in clinical settings: an institutional survey",
+        "dc:creator": "Aronoff N.",
+        "prism:publicationName": "Journal of the Medical Library Association",
+        "prism:issn": "15365050",
+        "prism:eIssn": "15589439",
+        "prism:volume": "114",
+        "prism:issueIdentifier": "4",
+        "prism:pageRange": "445-451",
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.5195/jmla.2026.2396",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Jacobs School of Medicine and Biomedical Sciences",
+            "affiliation-city": "Buffalo",
+            "affiliation-country": "United States"
+          }
+        ],
+        "pubmed-id": "42889761",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "17857",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105031938417"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105031938417?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105031938417&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105031938417&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105031938417",
+        "dc:identifier": "SCOPUS_ID:105031938417",
+        "eid": "2-s2.0-105031938417",
+        "dc:title": "When Digital Fits and When Human Matters: Attachment, Trust, and User Profiles in Communication Formats in Primary Care from Face-to-Face to AI",
+        "dc:creator": "Mahal J.",
+        "prism:publicationName": "Ppmp Psychotherapie Psychosomatik Medizinische Psychologie",
+        "prism:issn": "09372032",
+        "prism:eIssn": "14391058",
+        "prism:volume": "76",
+        "prism:issueIdentifier": "9-10",
+        "prism:pageRange": "399-410",
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "1 October 2026",
+        "prism:doi": "10.1055/a-2791-1642",
+        "citedby-count": "2",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universität Heidelberg",
+            "affiliation-city": "Heidelberg",
+            "affiliation-country": "Germany"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Universitätsklinikum Heidelberg",
+            "affiliation-city": "Heidelberg",
+            "affiliation-country": "Germany"
+          }
+        ],
+        "pubmed-id": "41760098",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "18135",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105036812949"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105036812949?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105036812949&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105036812949&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105036812949",
+        "dc:identifier": "SCOPUS_ID:105036812949",
+        "eid": "2-s2.0-105036812949",
+        "dc:title": "Sexual function and intimate partner violence in middle-aged women: a community-based, dual-focus study in Spain",
+        "dc:creator": "Martínez-Madrid M.M.",
+        "prism:publicationName": "Menopause",
+        "prism:issn": "10723714",
+        "prism:eIssn": "15300374",
+        "prism:volume": "33",
+        "prism:issueIdentifier": "10",
+        "prism:pageRange": "1049-1058",
+        "prism:coverDate": "2026-10-01",
+        "prism:coverDisplayDate": "October 2026",
+        "prism:doi": "10.1097/GME.0000000000002770",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidad de Murcia",
+            "affiliation-city": "Murcia",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "pubmed-id": "41875274",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "27666",
+        "openaccess": "2",
+        "openaccessFlag": false,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105052531769"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105052531769?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105052531769&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105052531769&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105052531769",
+        "dc:identifier": "SCOPUS_ID:105052531769",
+        "eid": "2-s2.0-105052531769",
+        "dc:title": "AI-assisted hierarchical primary care and health equity among older adults with chronic diseases: a matched observational mixed-methods study in China",
+        "dc:creator": "Cheng H.",
+        "prism:publicationName": "Frontiers in Public Health",
+        "prism:eIssn": "22962565",
+        "prism:volume": "14",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-09-22",
+        "prism:coverDisplayDate": "22 September 2026",
+        "prism:doi": "10.3389/fpubh.2026.1909288",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Guangdong Medical University",
+            "affiliation-city": "Zhanjiang",
+            "affiliation-country": "China"
+          }
+        ],
+        "pubmed-id": "42840031",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "1909288",
+        "source-id": "21100798718",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105050207231"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105050207231?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105050207231&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105050207231&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105050207231",
+        "dc:identifier": "SCOPUS_ID:105050207231",
+        "eid": "2-s2.0-105050207231",
+        "dc:title": "Male survivors of childhood cancer and perceptions of sexual dysfunction risk: A report from the Childhood Cancer Survivor Study",
+        "dc:creator": "Demedis J.",
+        "prism:publicationName": "Cancer",
+        "prism:issn": "0008543X",
+        "prism:eIssn": "10970142",
+        "prism:volume": "132",
+        "prism:issueIdentifier": "18",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-09-15",
+        "prism:coverDisplayDate": "15 September 2026",
+        "prism:doi": "10.1002/cncr.70599",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "University of Colorado Anschutz Department of Pediatrics",
+            "affiliation-city": "Aurora",
+            "affiliation-country": "United States"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Children’s Hospital Colorado",
+            "affiliation-city": "Aurora",
+            "affiliation-country": "United States"
+          }
+        ],
+        "pubmed-id": "42723524",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "e70599",
+        "source-id": "28785",
+        "openaccess": "2",
+        "openaccessFlag": false,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105050401827"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105050401827?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105050401827&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105050401827&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105050401827",
+        "dc:identifier": "SCOPUS_ID:105050401827",
+        "eid": "2-s2.0-105050401827",
+        "dc:title": "From Dr. Google to Dr. AI: medical misinformation, clinical trust, and ethical responsibility in contemporary medicine",
+        "dc:creator": "Barrios-Núñez Á.",
+        "prism:publicationName": "Gaceta Medica De Caracas",
+        "prism:issn": "03674762",
+        "prism:eIssn": "27390012",
+        "prism:volume": "134",
+        "prism:issueIdentifier": "3",
+        "prism:pageRange": "973-981",
+        "prism:coverDate": "2026-09-04",
+        "prism:coverDisplayDate": "4 September 2026",
+        "prism:doi": "10.47307/GMC.2026.134.3.23",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Clínica General del Norte",
+            "affiliation-city": "Barranquilla",
+            "affiliation-country": "Colombia"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "28006",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046837556"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046837556?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105046837556&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105046837556&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0001691826014034"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105046837556",
+        "dc:identifier": "SCOPUS_ID:105046837556",
+        "eid": "2-s2.0-105046837556",
+        "dc:title": "The use of large language models in automated depression detection",
+        "dc:creator": "Ling S.H.",
+        "prism:publicationName": "Acta Psychologica",
+        "prism:issn": "00016918",
+        "prism:eIssn": "18736297",
+        "prism:volume": "269",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-09-01",
+        "prism:coverDisplayDate": "September 2026",
+        "prism:doi": "10.1016/j.actpsy.2026.107602",
+        "pii": "S0001691826014034",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "University of Limerick School of Medicine",
+            "affiliation-city": "Limerick",
+            "affiliation-country": "Ireland"
+          }
+        ],
+        "pubmed-id": "42579978",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "107602",
+        "source-id": "29424",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105047817282"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105047817282?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105047817282&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105047817282&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S2352914826000778"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105047817282",
+        "dc:identifier": "SCOPUS_ID:105047817282",
+        "eid": "2-s2.0-105047817282",
+        "dc:title": "The moderating effect of large language models hallucinations on the relationship between task–technology fit and healthcare AI utilization among physicians in Jordan: A cross-sectional study",
+        "dc:creator": "Alzu'bi A.A.",
+        "prism:publicationName": "Informatics in Medicine Unlocked",
+        "prism:eIssn": "23529148",
+        "prism:volume": "65",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-09-01",
+        "prism:coverDisplayDate": "September 2026",
+        "prism:doi": "10.1016/j.imu.2026.101807",
+        "pii": "S2352914826000778",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Jordan University of Science and Technology",
+            "affiliation-city": "Irbid",
+            "affiliation-country": "Jordan"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "101807",
+        "source-id": "21100780477",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105042584384"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105042584384?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105042584384&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105042584384&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105042584384",
+        "dc:identifier": "SCOPUS_ID:105042584384",
+        "eid": "2-s2.0-105042584384",
+        "dc:title": "Online Andrology: Real-World Status Quo of Patients’ Online Information Sources and Comparison With Large Language Models in Germany",
+        "dc:creator": "Max T.",
+        "prism:publicationName": "Andrology",
+        "prism:issn": "20472919",
+        "prism:eIssn": "20472927",
+        "prism:volume": "14",
+        "prism:issueIdentifier": "6",
+        "prism:pageRange": "1823-1830",
+        "prism:coverDate": "2026-09-01",
+        "prism:coverDisplayDate": "September 2026",
+        "prism:doi": "10.1111/andr.70286",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universitätsklinikum Freiburg",
+            "affiliation-city": "Freiburg im Breisgau",
+            "affiliation-country": "Germany"
+          }
+        ],
+        "pubmed-id": "42333634",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "21100232419",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryvor"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

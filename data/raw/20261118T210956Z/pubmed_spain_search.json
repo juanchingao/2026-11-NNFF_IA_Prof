@@ -1,0 +1,27 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "0",
+    "retmax": "0",
+    "retstart": "0",
+    "idlist": [],
+    "translationset": [],
+    "querytranslation": "(\"artificial intelligence\"[Title/Abstract] OR \"generative AI\"[Title/Abstract] OR ChatGPT[Title/Abstract] OR \"large language model*\"[Title/Abstract]) AND ((\"medical educator*\"[Title/Abstract] OR \"medical faculty\"[Title/Abstract] OR \"faculty development\"[Title/Abstract] OR \"clinical teacher*\"[Title/Abstract] OR preceptor*[Title/Abstract] OR supervisor*[Title/Abstract] OR \"medical education\"[Title/Abstract]) OR (\"family medicine\"[Title/Abstract] OR \"general practice\"[Title/Abstract] OR \"primary care\"[Title/Abstract] OR \"general practitioner*\"[Title/Abstract])) AND (Spain[Title/Abstract] OR Spanish[Title/Abstract] OR EspaA[Title/Abstract]a[Title/Abstract])",
+    "errorlist": {
+      "phrasesnotfound": [
+        "a"
+      ],
+      "fieldsnotfound": []
+    },
+    "warninglist": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [],
+      "outputmessages": [
+        "No items found."
+      ]
+    }
+  }
+}

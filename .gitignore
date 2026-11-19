@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.Renviron.*
+!.Renviron.example
+__pycache__/
+.venv/
+data/private/
+config/*.local.*

@@ -1,0 +1,436 @@
+{
+  "search-results": {
+    "opensearch:totalResults": "132",
+    "opensearch:startIndex": "125",
+    "opensearch:itemsPerPage": "25",
+    "opensearch:Query": {
+      "@role": "request",
+      "@searchTerms": "TITLE-ABS-KEY((\"artificial intelligence\" OR \"generative AI\" OR ChatGPT OR \"large language model*\") AND ((\"medical educator*\" OR \"medical faculty\" OR \"faculty development\" OR \"clinical teacher*\" OR preceptor* OR supervisor* OR \"medical education\") OR (\"family medicine\" OR \"general practice\" OR \"primary care\" OR \"general practitioner*\")) AND (Spain OR Spanish OR \"España\"))",
+      "@startPage": "125"
+    },
+    "link": [
+      {
+        "@_fa": "true",
+        "@ref": "self",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=125&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+OR+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29%29+AND+%28Spain+OR+Spanish+OR+%22Espa%C3%B1a%22%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "first",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=0&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+OR+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29%29+AND+%28Spain+OR+Spanish+OR+%22Espa%C3%B1a%22%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "prev",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=100&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+OR+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29%29+AND+%28Spain+OR+Spanish+OR+%22Espa%C3%B1a%22%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "last",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=107&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+OR+%28%22family+medicine%22+OR+%22general+practice%22+OR+%22primary+care%22+OR+%22general+practitioner*%22%29%29+AND+%28Spain+OR+Spanish+OR+%22Espa%C3%B1a%22%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      }
+    ],
+    "entry": [
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/84883265895"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/84883265895?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84883265895&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84883265895&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0168169913001737"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/84883265895",
+        "dc:identifier": "SCOPUS_ID:84883265895",
+        "eid": "2-s2.0-84883265895",
+        "dc:title": "The role of information and communication technologies in the modernisation of water user associations' management",
+        "dc:creator": "Soto-Garcia M.",
+        "prism:publicationName": "Computers and Electronics in Agriculture",
+        "prism:issn": "01681699",
+        "prism:volume": "98",
+        "prism:pageRange": "121-130",
+        "prism:coverDate": "2013-01-01",
+        "prism:coverDisplayDate": "October 2013",
+        "prism:doi": "10.1016/j.compag.2013.08.005",
+        "pii": "S0168169913001737",
+        "citedby-count": "25",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Comunidad de Regantes del Campo de Cartagena",
+            "affiliation-city": "Cartagena",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "30441",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/84866983270"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/84866983270?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84866983270&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84866983270&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S1134323010650089"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/84866983270",
+        "dc:identifier": "SCOPUS_ID:84866983270",
+        "eid": "2-s2.0-84866983270",
+        "dc:title": "Adding questions about cardiovascular risk factors improve the ability of the ADA questionnaire to identify unknown diabetic patients in Spain",
+        "dc:creator": "Álvarez-Guisasola F.",
+        "prism:publicationName": "Avances En Diabetologia",
+        "prism:issn": "11343230",
+        "prism:volume": "26",
+        "prism:issueIdentifier": "5",
+        "prism:pageRange": "347-352",
+        "prism:coverDate": "2010-10-01",
+        "prism:coverDisplayDate": "October 2010",
+        "prism:doi": "10.1016/S1134-3230(10)65008-9",
+        "pii": "S1134323010650089",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Spanish Society of Family and Community Medicine",
+            "affiliation-city": "Gijon",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "20000195087",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/77952550112"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/77952550112?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=77952550112&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=77952550112&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0305048309001042"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/77952550112",
+        "dc:identifier": "SCOPUS_ID:77952550112",
+        "eid": "2-s2.0-77952550112",
+        "dc:title": "WISCHE: A DSS for water irrigation scheduling",
+        "dc:creator": "Almiñana M.",
+        "prism:publicationName": "Omega",
+        "prism:issn": "03050483",
+        "prism:volume": "38",
+        "prism:issueIdentifier": "6",
+        "prism:pageRange": "492-500",
+        "prism:coverDate": "2010-01-01",
+        "prism:coverDisplayDate": "December 2010",
+        "prism:doi": "10.1016/j.omega.2009.12.006",
+        "pii": "S0305048309001042",
+        "citedby-count": "34",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidad Miguel Hernández de Elche",
+            "affiliation-city": "Elche",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "21915",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/73349090001"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/73349090001?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=73349090001&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=73349090001&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/73349090001",
+        "dc:identifier": "SCOPUS_ID:73349090001",
+        "eid": "2-s2.0-73349090001",
+        "dc:title": "A new rule generation method to develop a decision support system for integrated management at river basin scale",
+        "dc:creator": "Benedetti L.",
+        "prism:publicationName": "Water Science and Technology",
+        "prism:issn": "02731223",
+        "prism:volume": "60",
+        "prism:issueIdentifier": "8",
+        "prism:pageRange": "2035-2040",
+        "prism:coverDate": "2009-01-01",
+        "prism:coverDisplayDate": "2009",
+        "prism:doi": "10.2166/wst.2009.522",
+        "citedby-count": "24",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universiteit Gent",
+            "affiliation-city": "Ghent",
+            "affiliation-country": "Belgium"
+          }
+        ],
+        "pubmed-id": "19844050",
+        "prism:aggregationType": "Book Series",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "19376",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/33646198759"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/33646198759?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=33646198759&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=33646198759&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S009813540600041X"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/33646198759",
+        "dc:identifier": "SCOPUS_ID:33646198759",
+        "eid": "2-s2.0-33646198759",
+        "dc:title": "Rule-based intelligent monitoring and control of marc brandy stills",
+        "dc:creator": "Saco P.",
+        "prism:publicationName": "Computers and Chemical Engineering",
+        "prism:issn": "00981354",
+        "prism:volume": "30",
+        "prism:issueIdentifier": "6-7",
+        "prism:pageRange": "1132-1140",
+        "prism:coverDate": "2006-05-15",
+        "prism:coverDisplayDate": "15 May 2006",
+        "prism:doi": "10.1016/j.compchemeng.2006.02.015",
+        "pii": "S009813540600041X",
+        "citedby-count": "3",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidade de Santiago de Compostela",
+            "affiliation-city": "Santiago de Compostela",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "24600",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0028736886"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0028736886?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0028736886&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0028736886&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0028736886",
+        "dc:identifier": "SCOPUS_ID:0028736886",
+        "eid": "2-s2.0-0028736886",
+        "dc:title": "Knowledge based approach to fault detection and diagnosis in industrial processes: A case study",
+        "dc:creator": "Alonso Gonzalez C.J.",
+        "prism:publicationName": "IEEE International Symposium on Industrial Electronics",
+        "prism:pageRange": "397-402",
+        "prism:coverDate": "1994-12-01",
+        "prism:coverDisplayDate": "1994",
+        "citedby-count": "3",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Universidad de Valladolid",
+            "affiliation-city": "Valladolid",
+            "affiliation-country": "Spain"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "21100516867",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0027961453"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0027961453?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0027961453&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0027961453&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0027961453",
+        "dc:identifier": "SCOPUS_ID:0027961453",
+        "eid": "2-s2.0-0027961453",
+        "dc:title": "Interviewing expertise in primary care medicine: A knowledge-based support system",
+        "dc:creator": "Warren J.R.",
+        "prism:publicationName": "Proceedings of the Hawaii International Conference on System Sciences",
+        "prism:issn": "10603425",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[0818650702, 9780818650703]"
+          }
+        ],
+        "prism:volume": "3",
+        "prism:pageRange": "173-182",
+        "prism:coverDate": "1994-01-01",
+        "prism:coverDisplayDate": "1994",
+        "prism:doi": "10.1109/hicss.1994.323354",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Adelaide University",
+            "affiliation-city": "Adelaide",
+            "affiliation-country": "Australia"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "21101453465",
+        "openaccess": "0",
+        "openaccessFlag": false
+      }
+    ]
+  }
+}

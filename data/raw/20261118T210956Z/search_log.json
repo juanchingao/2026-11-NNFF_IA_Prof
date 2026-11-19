@@ -1,0 +1,134 @@
+[
+  {
+    "source": "pubmed",
+    "topic": "faculty",
+    "query": "(\"artificial intelligence\"[Title/Abstract] OR \"generative AI\"[Title/Abstract] OR ChatGPT[Title/Abstract] OR \"large language model*\"[Title/Abstract]) AND (\"medical educator*\"[Title/Abstract] OR \"medical faculty\"[Title/Abstract] OR \"faculty development\"[Title/Abstract] OR \"clinical teacher*\"[Title/Abstract] OR preceptor*[Title/Abstract] OR supervisor*[Title/Abstract] OR \"medical education\"[Title/Abstract]) AND (\"training need*\"[Title/Abstract] OR \"learning need*\"[Title/Abstract] OR competenc*[Title/Abstract] OR literacy[Title/Abstract] OR survey*[Title/Abstract] OR questionnaire*[Title/Abstract] OR readiness[Title/Abstract] OR attitude*[Title/Abstract])",
+    "utc": "20261118T210956Z",
+    "retrieved": 200,
+    "total": 1448,
+    "status": "ok",
+    "limit": 200,
+    "truncated": true
+  },
+  {
+    "source": "pubmed",
+    "topic": "family_medicine",
+    "query": "(\"artificial intelligence\"[Title/Abstract] OR \"generative AI\"[Title/Abstract] OR ChatGPT[Title/Abstract] OR \"large language model*\"[Title/Abstract]) AND (\"family medicine\"[Title/Abstract] OR \"general practice\"[Title/Abstract] OR \"primary care\"[Title/Abstract] OR \"general practitioner*\"[Title/Abstract]) AND (\"training need*\"[Title/Abstract] OR \"learning need*\"[Title/Abstract] OR competenc*[Title/Abstract] OR literacy[Title/Abstract] OR survey*[Title/Abstract] OR questionnaire*[Title/Abstract] OR readiness[Title/Abstract] OR attitude*[Title/Abstract])",
+    "utc": "20261118T210956Z",
+    "retrieved": 200,
+    "total": 379,
+    "status": "ok",
+    "limit": 200,
+    "truncated": true
+  },
+  {
+    "source": "pubmed",
+    "topic": "spain",
+    "query": "(\"artificial intelligence\"[Title/Abstract] OR \"generative AI\"[Title/Abstract] OR ChatGPT[Title/Abstract] OR \"large language model*\"[Title/Abstract]) AND ((\"medical educator*\"[Title/Abstract] OR \"medical faculty\"[Title/Abstract] OR \"faculty development\"[Title/Abstract] OR \"clinical teacher*\"[Title/Abstract] OR preceptor*[Title/Abstract] OR supervisor*[Title/Abstract] OR \"medical education\"[Title/Abstract]) OR (\"family medicine\"[Title/Abstract] OR \"general practice\"[Title/Abstract] OR \"primary care\"[Title/Abstract] OR \"general practitioner*\"[Title/Abstract])) AND (Spain[Title/Abstract] OR Spanish[Title/Abstract] OR EspaÃ[Title/Abstract]±a[Title/Abstract])",
+    "utc": "20261118T210956Z",
+    "retrieved": 0,
+    "total": 0,
+    "status": "ok",
+    "limit": 200,
+    "truncated": false
+  },
+  {
+    "source": "scopus",
+    "topic": "faculty",
+    "query": "TITLE-ABS-KEY((\"artificial intelligence\" OR \"generative AI\" OR ChatGPT OR \"large language model*\") AND (\"medical educator*\" OR \"medical faculty\" OR \"faculty development\" OR \"clinical teacher*\" OR preceptor* OR supervisor* OR \"medical education\") AND (\"training need*\" OR \"learning need*\" OR competenc* OR literacy OR survey* OR questionnaire* OR readiness OR attitude*))",
+    "utc": "20261118T210956Z",
+    "retrieved": 200,
+    "total": 3441,
+    "status": "ok",
+    "limit": 200,
+    "truncated": true
+  },
+  {
+    "source": "scopus",
+    "topic": "family_medicine",
+    "query": "TITLE-ABS-KEY((\"artificial intelligence\" OR \"generative AI\" OR ChatGPT OR \"large language model*\") AND (\"family medicine\" OR \"general practice\" OR \"primary care\" OR \"general practitioner*\") AND (\"training need*\" OR \"learning need*\" OR competenc* OR literacy OR survey* OR questionnaire* OR readiness OR attitude*))",
+    "utc": "20261118T210956Z",
+    "retrieved": 200,
+    "total": 780,
+    "status": "ok",
+    "limit": 200,
+    "truncated": true
+  },
+  {
+    "source": "scopus",
+    "topic": "spain",
+    "query": "TITLE-ABS-KEY((\"artificial intelligence\" OR \"generative AI\" OR ChatGPT OR \"large language model*\") AND ((\"medical educator*\" OR \"medical faculty\" OR \"faculty development\" OR \"clinical teacher*\" OR preceptor* OR supervisor* OR \"medical education\") OR (\"family medicine\" OR \"general practice\" OR \"primary care\" OR \"general practitioner*\")) AND (Spain OR Spanish OR EspaÃ±a))",
+    "utc": "20261118T210956Z",
+    "retrieved": 131,
+    "total": 131,
+    "status": "ok",
+    "limit": 200,
+    "truncated": false
+  },
+  {
+    "source": "wos",
+    "topic": "faculty",
+    "query": "TS=((\"artificial intelligence\" OR \"generative AI\" OR ChatGPT OR \"large language model*\") AND (\"medical educator*\" OR \"medical faculty\" OR \"faculty development\" OR \"clinical teacher*\" OR preceptor* OR supervisor* OR \"medical education\") AND (\"training need*\" OR \"learning need*\" OR competenc* OR literacy OR survey* OR questionnaire* OR readiness OR attitude*))",
+    "utc": "20261118T210956Z",
+    "retrieved": 200,
+    "total": 1717,
+    "status": "ok",
+    "limit": 200,
+    "truncated": true
+  },
+  {
+    "source": "wos",
+    "topic": "family_medicine",
+    "query": "TS=((\"artificial intelligence\" OR \"generative AI\" OR ChatGPT OR \"large language model*\") AND (\"family medicine\" OR \"general practice\" OR \"primary care\" OR \"general practitioner*\") AND (\"training need*\" OR \"learning need*\" OR competenc* OR literacy OR survey* OR questionnaire* OR readiness OR attitude*))",
+    "utc": "20261118T210956Z",
+    "retrieved": 200,
+    "total": 409,
+    "status": "ok",
+    "limit": 200,
+    "truncated": true
+  },
+  {
+    "source": "wos",
+    "topic": "spain",
+    "query": "TS=((\"artificial intelligence\" OR \"generative AI\" OR ChatGPT OR \"large language model*\") AND ((\"medical educator*\" OR \"medical faculty\" OR \"faculty development\" OR \"clinical teacher*\" OR preceptor* OR supervisor* OR \"medical education\") OR (\"family medicine\" OR \"general practice\" OR \"primary care\" OR \"general practitioner*\")) AND (Spain OR Spanish OR EspaÃ±a))",
+    "utc": "20261118T210956Z",
+    "retrieved": 83,
+    "total": 83,
+    "status": "ok",
+    "limit": 200,
+    "truncated": false
+  },
+  {
+    "source": "openalex",
+    "topic": "faculty",
+    "query": "artificial intelligence medical faculty training needs",
+    "utc": "20261118T210956Z",
+    "retrieved": 200,
+    "total": 66925,
+    "status": "ok",
+    "limit": 200,
+    "truncated": true
+  },
+  {
+    "source": "openalex",
+    "topic": "family_medicine",
+    "query": "artificial intelligence family medicine training survey",
+    "utc": "20261118T210956Z",
+    "retrieved": 200,
+    "total": 105741,
+    "status": "ok",
+    "limit": 200,
+    "truncated": true
+  },
+  {
+    "source": "openalex",
+    "topic": "spain",
+    "query": "artificial intelligence medical education Spain",
+    "utc": "20261118T210956Z",
+    "retrieved": 200,
+    "total": 71520,
+    "status": "ok",
+    "limit": 200,
+    "truncated": true
+  }
+]

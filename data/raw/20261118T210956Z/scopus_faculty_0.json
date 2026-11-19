@@ -1,0 +1,1577 @@
+{
+  "search-results": {
+    "opensearch:totalResults": "3441",
+    "opensearch:startIndex": "0",
+    "opensearch:itemsPerPage": "25",
+    "opensearch:Query": {
+      "@role": "request",
+      "@searchTerms": "TITLE-ABS-KEY((\"artificial intelligence\" OR \"generative AI\" OR ChatGPT OR \"large language model*\") AND (\"medical educator*\" OR \"medical faculty\" OR \"faculty development\" OR \"clinical teacher*\" OR preceptor* OR supervisor* OR \"medical education\") AND (\"training need*\" OR \"learning need*\" OR competenc* OR literacy OR survey* OR questionnaire* OR readiness OR attitude*))",
+      "@startPage": "0"
+    },
+    "link": [
+      {
+        "@_fa": "true",
+        "@ref": "self",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=0&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+AND+%28%22training+need*%22+OR+%22learning+need*%22+OR+competenc*+OR+literacy+OR+survey*+OR+questionnaire*+OR+readiness+OR+attitude*%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "first",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=0&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+AND+%28%22training+need*%22+OR+%22learning+need*%22+OR+competenc*+OR+literacy+OR+survey*+OR+questionnaire*+OR+readiness+OR+attitude*%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "next",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=25&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+AND+%28%22training+need*%22+OR+%22learning+need*%22+OR+competenc*+OR+literacy+OR+survey*+OR+questionnaire*+OR+readiness+OR+attitude*%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "last",
+        "@href": "https://api.elsevier.com/content/search/scopus?start=3416&count=25&query=TITLE-ABS-KEY%28%28%22artificial+intelligence%22+OR+%22generative+AI%22+OR+ChatGPT+OR+%22large+language+model*%22%29+AND+%28%22medical+educator*%22+OR+%22medical+faculty%22+OR+%22faculty+development%22+OR+%22clinical+teacher*%22+OR+preceptor*+OR+supervisor*+OR+%22medical+education%22%29+AND+%28%22training+need*%22+OR+%22learning+need*%22+OR+competenc*+OR+literacy+OR+survey*+OR+questionnaire*+OR+readiness+OR+attitude*%29%29&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      }
+    ],
+    "entry": [
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105051954322"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105051954322?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105051954322&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105051954322&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0957417426034536"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105051954322",
+        "dc:identifier": "SCOPUS_ID:105051954322",
+        "eid": "2-s2.0-105051954322",
+        "dc:title": "Bridging semantic and physical spaces: Paradigms and mechanisms of spatio-temporal large language models in transportation and urban computing",
+        "dc:creator": "Fan J.",
+        "prism:publicationName": "Expert Systems with Applications",
+        "prism:issn": "09574174",
+        "prism:volume": "334",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-02-01",
+        "prism:coverDisplayDate": "1 February 2027",
+        "prism:doi": "10.1016/j.eswa.2026.134549",
+        "pii": "S0957417426034536",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Nanjing University of Science and Technology",
+            "affiliation-city": "Nanjing",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "re",
+        "subtypeDescription": "Review",
+        "article-number": "134549",
+        "source-id": "24201",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105053793132"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105053793132?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105053793132&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105053793132&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S026069172600496X"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105053793132",
+        "dc:identifier": "SCOPUS_ID:105053793132",
+        "eid": "2-s2.0-105053793132",
+        "dc:title": "Cognitive Offload Visibility: A design principle for instructional design and assessment in AI-mediated nursing education",
+        "dc:creator": "De Gagne J.C.",
+        "prism:publicationName": "Nurse Education Today",
+        "prism:issn": "02606917",
+        "prism:eIssn": "15322793",
+        "prism:volume": "169",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-02-01",
+        "prism:coverDisplayDate": "February 2027",
+        "prism:doi": "10.1016/j.nedt.2026.107468",
+        "pii": "S026069172600496X",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Duke University",
+            "affiliation-city": "Durham",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "107468",
+        "source-id": "28806",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055204137"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055204137?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105055204137&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105055204137&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0260691726005186"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105055204137",
+        "dc:identifier": "SCOPUS_ID:105055204137",
+        "eid": "2-s2.0-105055204137",
+        "dc:title": "Exploring faculty members' experiences with artificial intelligence–supported teaching tools: An exploratory qualitative study",
+        "dc:creator": "Amin S.M.",
+        "prism:publicationName": "Nurse Education Today",
+        "prism:issn": "02606917",
+        "prism:eIssn": "15322793",
+        "prism:volume": "169",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-02-01",
+        "prism:coverDisplayDate": "February 2027",
+        "prism:doi": "10.1016/j.nedt.2026.107490",
+        "pii": "S0260691726005186",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Qassim University",
+            "affiliation-city": "Al-Mulida",
+            "affiliation-country": "Saudi Arabia"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Faculty of Nursing",
+            "affiliation-city": "Damanhour",
+            "affiliation-country": "Egypt"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "107490",
+        "source-id": "28806",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055928203"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055928203?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105055928203&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105055928203&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0378775326026972"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105055928203",
+        "dc:identifier": "SCOPUS_ID:105055928203",
+        "eid": "2-s2.0-105055928203",
+        "dc:title": "Agentic AI for intelligent battery management systems: From diagnosis to autonomous control",
+        "dc:creator": "Namazi H.",
+        "prism:publicationName": "Journal of Power Sources",
+        "prism:issn": "03787753",
+        "prism:volume": "700",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-02-01",
+        "prism:coverDisplayDate": "1 February 2027",
+        "prism:doi": "10.1016/j.jpowsour.2026.241947",
+        "pii": "S0378775326026972",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Monash University Malaysia",
+            "affiliation-city": "Sunway City",
+            "affiliation-country": "Malaysia"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Universitas Muhammadiyah Yogyakarta",
+            "affiliation-city": "Yogyakarta",
+            "affiliation-country": "Indonesia"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Faculty of Mechanical Engineering",
+            "affiliation-city": "Prague",
+            "affiliation-country": "Czech Republic"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "241947",
+        "source-id": "18063",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046240851"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046240851?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105046240851&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105046240851&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105046240851",
+        "dc:identifier": "SCOPUS_ID:105046240851",
+        "eid": "2-s2.0-105046240851",
+        "dc:title": "Knowledge Graph-Enhanced Medical Large Language Models: Challenges, Methods, and Future Directions",
+        "dc:creator": "Li X.",
+        "prism:publicationName": "Lecture Notes in Computer Science",
+        "prism:issn": "03029743",
+        "prism:eIssn": "16113349",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9789819234400]"
+          }
+        ],
+        "prism:volume": "16656 LNCS",
+        "prism:pageRange": "442-454",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-981-92-3441-7_37",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "NUS Yong Loo Lin School of Medicine",
+            "affiliation-city": "Singapore City",
+            "affiliation-country": "Singapore"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "25674",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105054526269"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105054526269?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105054526269&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105054526269&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0002961026005027"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105054526269",
+        "dc:identifier": "SCOPUS_ID:105054526269",
+        "eid": "2-s2.0-105054526269",
+        "dc:title": "Artificial intelligence modeling use in the enhancement of the Advanced Trauma Life Support course: Towards improving course efficiency & provider performance",
+        "dc:creator": "Hamza D.",
+        "prism:publicationName": "American Journal of Surgery",
+        "prism:issn": "00029610",
+        "prism:eIssn": "18791883",
+        "prism:volume": "263",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "January 2027",
+        "prism:doi": "10.1016/j.amjsurg.2026.117317",
+        "pii": "S0002961026005027",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "UT Southwestern Medical Center",
+            "affiliation-city": "Dallas",
+            "affiliation-country": "United States"
+          }
+        ],
+        "pubmed-id": "42950776",
+        "prism:aggregationType": "Journal",
+        "subtype": "ed",
+        "subtypeDescription": "Editorial",
+        "article-number": "117317",
+        "source-id": "20442",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105044015450"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105044015450?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105044015450&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105044015450&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105044015450",
+        "dc:identifier": "SCOPUS_ID:105044015450",
+        "eid": "2-s2.0-105044015450",
+        "dc:title": "27th International Conference on Artificial Intelligence in Education, AIED 2026",
+        "prism:publicationName": "Lecture Notes in Computer Science",
+        "prism:issn": "03029743",
+        "prism:eIssn": "16113349",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783032297723]"
+          }
+        ],
+        "prism:volume": "16586 LNAI",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "citedby-count": "0",
+        "prism:aggregationType": "Book Series",
+        "subtype": "cr",
+        "subtypeDescription": "Conference Review",
+        "source-id": "25674",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105043917089"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105043917089?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105043917089&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105043917089&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105043917089",
+        "dc:identifier": "SCOPUS_ID:105043917089",
+        "eid": "2-s2.0-105043917089",
+        "dc:title": "A Generator-Aligner Pipeline for LLM-Based Situational Judgment Test Generation",
+        "dc:creator": "He X.",
+        "prism:publicationName": "Lecture Notes in Computer Science",
+        "prism:issn": "03029743",
+        "prism:eIssn": "16113349",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783032297594]"
+          }
+        ],
+        "prism:volume": "16583 LNAI",
+        "prism:pageRange": "361-369",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-3-032-29760-0_40",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "University of Toronto",
+            "affiliation-city": "Toronto",
+            "affiliation-country": "Canada"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Beijing Normal University",
+            "affiliation-city": "Beijing",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "25674",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105048749828"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105048749828?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105048749828&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105048749828&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105048749828",
+        "dc:identifier": "SCOPUS_ID:105048749828",
+        "eid": "2-s2.0-105048749828",
+        "dc:title": "7th International Conference on Higher Education Learning Methodologies and Technologies Online, HELMeTO 2025",
+        "prism:publicationName": "Communications in Computer and Information Science",
+        "prism:issn": "18650929",
+        "prism:eIssn": "18650937",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783032318527]"
+          }
+        ],
+        "prism:volume": "2959 CCIS",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "citedby-count": "0",
+        "prism:aggregationType": "Book Series",
+        "subtype": "cr",
+        "subtypeDescription": "Conference Review",
+        "source-id": "17700155007",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046832401"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046832401?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105046832401&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105046832401&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105046832401",
+        "dc:identifier": "SCOPUS_ID:105046832401",
+        "eid": "2-s2.0-105046832401",
+        "dc:title": "Changing Trends in Evaluation Techniques in Education Due to Generative Artificial Intelligence: A Scoping Review",
+        "dc:creator": "Maini E.",
+        "prism:publicationName": "Smart Innovation Systems and Technologies",
+        "prism:issn": "21903018",
+        "prism:eIssn": "21903026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9789819591008]"
+          }
+        ],
+        "prism:volume": "486 SIST",
+        "prism:pageRange": "561-573",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-981-95-9101-5_41",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Amity University Hyderabad",
+            "affiliation-city": "Hyderabad",
+            "affiliation-country": "India"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "21100204111",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055350020"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055350020?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105055350020&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105055350020&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S138650562600523X"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105055350020",
+        "dc:identifier": "SCOPUS_ID:105055350020",
+        "eid": "2-s2.0-105055350020",
+        "dc:title": "Physician digital health literacy and generative AI for public health communication: a five-country comparative case study with a MedVid-informed digital twin model for Shanghai",
+        "dc:creator": "Han X.",
+        "prism:publicationName": "International Journal of Medical Informatics",
+        "prism:issn": "13865056",
+        "prism:eIssn": "18728243",
+        "prism:volume": "223",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "January 2027",
+        "prism:doi": "10.1016/j.ijmedinf.2026.106783",
+        "pii": "S138650562600523X",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Fudan University",
+            "affiliation-city": "Shanghai",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "106783",
+        "source-id": "23689",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105050227705"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105050227705?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105050227705&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105050227705&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0260691726004351"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105050227705",
+        "dc:identifier": "SCOPUS_ID:105050227705",
+        "eid": "2-s2.0-105050227705",
+        "dc:title": "AI-ready nurse educators: A cross-sectional mediation study of digital competence between digital literacy and artificial intelligence self-efficacy",
+        "dc:creator": "Amin S.M.",
+        "prism:publicationName": "Nurse Education Today",
+        "prism:issn": "02606917",
+        "prism:eIssn": "15322793",
+        "prism:volume": "168",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "January 2027",
+        "prism:doi": "10.1016/j.nedt.2026.107407",
+        "pii": "S0260691726004351",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Qassim University",
+            "affiliation-city": "Al-Mulida",
+            "affiliation-country": "Saudi Arabia"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Faculty of Nursing",
+            "affiliation-city": "Damanhour",
+            "affiliation-country": "Egypt"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "107407",
+        "source-id": "28806",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105054311255"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105054311255?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105054311255&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105054311255&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105054311255",
+        "dc:identifier": "SCOPUS_ID:105054311255",
+        "eid": "2-s2.0-105054311255",
+        "dc:title": "Redefining Scientific Skills Education: A Dutch National Delphi Study on Whether and When Students Can Use Generative AI",
+        "dc:creator": "Jongkind R.",
+        "prism:publicationName": "Lecture Notes in Computer Science",
+        "prism:issn": "03029743",
+        "prism:eIssn": "16113349",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783032379818]"
+          }
+        ],
+        "prism:volume": "16906 LNCS",
+        "prism:pageRange": "118-123",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-3-032-37982-5_19",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Amsterdam Public Health",
+            "affiliation-city": "Amsterdam",
+            "affiliation-country": "Netherlands"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "25674",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105051977395"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105051977395?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105051977395&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105051977395&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105051977395",
+        "dc:identifier": "SCOPUS_ID:105051977395",
+        "eid": "2-s2.0-105051977395",
+        "dc:title": "Integrating Artificial Intelligence in Higher Education for Work-Based Learning in the Age of Industry 5.0",
+        "dc:creator": "Balida D.A.R.",
+        "prism:publicationName": "Studies in Big Data",
+        "prism:issn": "21976503",
+        "prism:eIssn": "21976511",
+        "prism:volume": "191",
+        "prism:pageRange": "59-67",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-3-032-19498-5_6",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "International College of Engineering and Management",
+            "affiliation-city": "Muscat",
+            "affiliation-country": "Oman"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "ch",
+        "subtypeDescription": "Book Chapter",
+        "source-id": "21101054326",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105048774496"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105048774496?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105048774496&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105048774496&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105048774496",
+        "dc:identifier": "SCOPUS_ID:105048774496",
+        "eid": "2-s2.0-105048774496",
+        "dc:title": "When Pedagogical and Medical Care Meet Through Artificial Intelligence: A ChatGPT-Based Training Proposal for Medical Students",
+        "dc:creator": "Pennazio V.",
+        "prism:publicationName": "Communications in Computer and Information Science",
+        "prism:issn": "18650929",
+        "prism:eIssn": "18650937",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783032318527]"
+          }
+        ],
+        "prism:volume": "2959 CCIS",
+        "prism:pageRange": "361-371",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-3-032-31853-4_23",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Università degli Studi di Genova",
+            "affiliation-city": "Genoa",
+            "affiliation-country": "Italy"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "17700155007",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105043966762"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105043966762?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105043966762&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105043966762&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105043966762",
+        "dc:identifier": "SCOPUS_ID:105043966762",
+        "eid": "2-s2.0-105043966762",
+        "dc:title": "Mapping AI Literacy in Medical Education: A Review of Concepts and Teaching Practices",
+        "dc:creator": "Ma Y.",
+        "prism:publicationName": "Lecture Notes in Computer Science",
+        "prism:issn": "03029743",
+        "prism:eIssn": "16113349",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783032297723]"
+          }
+        ],
+        "prism:volume": "16586 LNAI",
+        "prism:pageRange": "300-308",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-3-032-29773-0_21",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "The University of Tennessee, Knoxville",
+            "affiliation-city": "Knoxville",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "25674",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055708418"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055708418?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105055708418&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105055708418&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S1877129726002601"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105055708418",
+        "dc:identifier": "SCOPUS_ID:105055708418",
+        "eid": "2-s2.0-105055708418",
+        "dc:title": "Professional identity formation in pharmacy in the era of artificial intelligence",
+        "dc:creator": "Elnaem M.H.",
+        "prism:publicationName": "Currents in Pharmacy Teaching and Learning",
+        "prism:issn": "18771297",
+        "prism:eIssn": "18771300",
+        "prism:volume": "19",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "January 2027",
+        "prism:doi": "10.1016/j.cptl.2026.102827",
+        "pii": "S1877129726002601",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Ulster University",
+            "affiliation-city": "Coleraine",
+            "affiliation-country": "United Kingdom"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "re",
+        "subtypeDescription": "Review",
+        "article-number": "102827",
+        "source-id": "19500157042",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105054701731"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105054701731?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105054701731&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105054701731&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105054701731",
+        "dc:identifier": "SCOPUS_ID:105054701731",
+        "eid": "2-s2.0-105054701731",
+        "dc:title": "Pedagogical Practices and Reflections on AI-Enhanced Innovation in Sustainability Education: Guiding AI Integration Through the IDEA Framework",
+        "dc:creator": "Acut D.P.",
+        "prism:publicationName": "World Sustainability Series",
+        "prism:issn": "21997373",
+        "prism:eIssn": "21997381",
+        "prism:volume": "Part F2739",
+        "prism:pageRange": "41-60",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-3-032-34574-5_3",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Cebu Technological University",
+            "affiliation-city": "Cebu",
+            "affiliation-country": "Philippines"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "ch",
+        "subtypeDescription": "Book Chapter",
+        "source-id": "21100925886",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105048603304"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105048603304?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105048603304&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105048603304&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105048603304",
+        "dc:identifier": "SCOPUS_ID:105048603304",
+        "eid": "2-s2.0-105048603304",
+        "dc:title": "Artificial Intelligence in Academia: A Systematic Review of Faculty Implications Across Design and Practice",
+        "dc:creator": "Fedeli L.",
+        "prism:publicationName": "Communications in Computer and Information Science",
+        "prism:issn": "18650929",
+        "prism:eIssn": "18650937",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783032318527]"
+          }
+        ],
+        "prism:volume": "2959 CCIS",
+        "prism:pageRange": "47-64",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-3-032-31853-4_4",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Università degli Studi di Macerata",
+            "affiliation-city": "Macerata",
+            "affiliation-country": "Italy"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "17700155007",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105051891654"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105051891654?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105051891654&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105051891654&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105051891654",
+        "dc:identifier": "SCOPUS_ID:105051891654",
+        "eid": "2-s2.0-105051891654",
+        "dc:title": "Integrating Artificial Intelligence and Human-Centered Pedagogies in the Business Management Curriculum of State Universities and Colleges (SUCs)",
+        "dc:creator": "Sabio H.S.",
+        "prism:publicationName": "Studies in Big Data",
+        "prism:issn": "21976503",
+        "prism:eIssn": "21976511",
+        "prism:volume": "191",
+        "prism:pageRange": "1-9",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-3-032-19498-5_1",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "West Visayas State University",
+            "affiliation-city": "Iloilo",
+            "affiliation-country": "Philippines"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "ch",
+        "subtypeDescription": "Book Chapter",
+        "source-id": "21101054326",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055846050"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105055846050?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105055846050&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105055846050&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105055846050",
+        "dc:identifier": "SCOPUS_ID:105055846050",
+        "eid": "2-s2.0-105055846050",
+        "dc:title": "Integrating Interdisciplinary Thinking Skills into University Curricula in the Age of Artificial Intelligence",
+        "dc:creator": "Alshamrani L.M.",
+        "prism:publicationName": "Foro De Educacion",
+        "prism:eIssn": "16987802",
+        "prism:volume": "25",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": "110-123",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "January 2027",
+        "prism:doi": "10.14201/fde.25105",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "King Saud University",
+            "affiliation-city": "Riyadh",
+            "affiliation-country": "Saudi Arabia"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "source-id": "21100903451",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105050330836"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105050330836?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105050330836&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105050330836&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0260691726004259"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105050330836",
+        "dc:identifier": "SCOPUS_ID:105050330836",
+        "eid": "2-s2.0-105050330836",
+        "dc:title": "Informal use of generative artificial intelligence by nursing interns during clinical placement: A multi-stakeholder interpretive description",
+        "dc:creator": "Zhang J.",
+        "prism:publicationName": "Nurse Education Today",
+        "prism:issn": "02606917",
+        "prism:eIssn": "15322793",
+        "prism:volume": "168",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "January 2027",
+        "prism:doi": "10.1016/j.nedt.2026.107397",
+        "pii": "S0260691726004259",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Zhejiang Shuren University",
+            "affiliation-city": "Hangzhou",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "107397",
+        "source-id": "28806",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105051303819"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105051303819?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105051303819&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105051303819&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0260691726004521"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105051303819",
+        "dc:identifier": "SCOPUS_ID:105051303819",
+        "eid": "2-s2.0-105051303819",
+        "dc:title": "Use of generative artificial intelligence and related technologies in clinical nursing education: A qualitative descriptive study of preceptor practices and perspectives",
+        "dc:creator": "Kra-Friedman A.",
+        "prism:publicationName": "Nurse Education Today",
+        "prism:issn": "02606917",
+        "prism:eIssn": "15322793",
+        "prism:volume": "168",
+        "prism:pageRange": null,
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "January 2027",
+        "prism:doi": "10.1016/j.nedt.2026.107424",
+        "pii": "S0260691726004521",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Jerusalem College of Technology",
+            "affiliation-city": "Jerusalem",
+            "affiliation-country": "Israel"
+          },
+          {
+            "@_fa": "true",
+            "affilname": "Ashkelon Academic College",
+            "affiliation-city": "Ashkelon",
+            "affiliation-country": "Israel"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "article-number": "107424",
+        "source-id": "28806",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherhybridgold"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Hybrid Gold"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105052922668"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105052922668?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105052922668&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105052922668&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105052922668",
+        "dc:identifier": "SCOPUS_ID:105052922668",
+        "eid": "2-s2.0-105052922668",
+        "dc:title": "Deepfakes as Financial Crime Infrastructure Evidentiary Standards and Statutory Remedies for Banking and Insurance",
+        "dc:creator": "Hanna H.W.",
+        "prism:publicationName": "Communications in Computer and Information Science",
+        "prism:issn": "18650929",
+        "prism:eIssn": "18650937",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783032397195]"
+          }
+        ],
+        "prism:volume": "3166 CCIS",
+        "prism:pageRange": "324-354",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-3-032-39720-1_12",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "Al-Mansour University College",
+            "affiliation-city": "Baghdad",
+            "affiliation-country": "Iraq"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "17700155007",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046186192"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105046186192?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105046186192&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105046186192&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105046186192",
+        "dc:identifier": "SCOPUS_ID:105046186192",
+        "eid": "2-s2.0-105046186192",
+        "dc:title": "Construction and Practice of a 5C3S Collaborative Innovation Model for Graduate Education Reform: A Case Study Based on a Biomedical Imaging Analysis Project",
+        "dc:creator": "Gao Y.",
+        "prism:publicationName": "Lecture Notes in Computer Science",
+        "prism:issn": "03029743",
+        "prism:eIssn": "16113349",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9789819237159]"
+          }
+        ],
+        "prism:volume": "16690 LNCS",
+        "prism:pageRange": "69-83",
+        "prism:coverDate": "2027-01-01",
+        "prism:coverDisplayDate": "2027",
+        "prism:doi": "10.1007/978-981-92-3716-6_6",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affilname": "School of Computer Science and Engineering, Central South University",
+            "affiliation-city": "Changsha",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Book Series",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "source-id": "25674",
+        "openaccess": "0",
+        "openaccessFlag": false
+      }
+    ]
+  }
+}
