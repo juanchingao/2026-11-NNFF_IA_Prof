@@ -1,0 +1,40 @@
+# Ficha del proyecto: la leen el portal, el índice y la IA. Mantenla al día.
+id: "2026-11-18_NNFF_IA_Prof"
+titulo: "2026-11-18 NNFF IA Prof"
+tipo: investigacion                    # Investigación · Proyecto de investigación
+subtipo: "proyecto"
+rol: ""                    # realizo | dirijo (tesis y TFG)
+institucion: ""
+estado: idea                # idea | solicitud | concedido | en_curso | analisis | difusion | cerrado
+financiador: ""
+promotor: ""                      # tercero de Dolibarr JALR (lo elige el portal)
+promotor_id: ""
+sesion_claude: ""                 # sesión de Claude de otro contenedor (p. ej. "wealth - nas"); con servicios.claude es el id
+fechas:
+  creado: 2026-11-18
+  inicio:
+  fin:
+  limite: 
+equipo:
+  - nombre: "Juan A Lopez-Rodriguez"
+    rol: IP
+palabras_clave: []
+servicios:                        # necesidades marcadas al crear
+  git: true
+  rstudio: true
+  biblio: false
+  postgres: false
+  web: false
+  claude: false
+  redcap: false
+enlaces:
+  repo: "https://github.com/juanchingao/2026-11-NNFF_IA_Prof"
+  onedrive: ""
+  rstudio: ""
+  web: ""
+  clinicaltrials: ""
+  redcap: ""                    # proyecto en REDCap (URL)
+  zenodo: ""                    # ids de los depósitos de Zenodo (los anota el portal)
+datos:
+  sensibles: false
+  ubicacion: ""   # ruta fuera de git (p. ej. NAS). Vacío = 3_empirica/data
